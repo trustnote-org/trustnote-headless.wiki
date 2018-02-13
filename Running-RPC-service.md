@@ -100,7 +100,7 @@ $ curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BV
 ```
 There are two parameters to this command: destination address (string) and amount in notes (integer).  On success, the response is the unit of the spending transaction (string).  If the command failed, an error message is returned.  It is possible that the command returns error due to lack of confirmed funds, in this case you should retry the command in a few minutes.
 
-If the destination address is invalid, the command returns error "invalid address".  To avoid this, it is recommended to validate user-entered withdrawal address using [TrustNote-common](../../common) library:
+If the destination address is invalid, the command returns error "invalid address".  To avoid this, it is recommended to validate user-entered withdrawal address using [TrustNote-common](../../trustnote-common) library:
 ```
 var validationUtils = require("common/validation_utils.js");
 if (!validationUtils.isValidAddress(address)){
