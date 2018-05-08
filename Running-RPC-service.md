@@ -17,6 +17,13 @@ The command has no parameters and returns and object with 3 keys:
 * `last_stable_mci`: last stable MCI
 * `count_unhandled`: number of unhandled units in the queue.  Large number indicates that sync is still in progress, 0 or small number means that the node is synced (it can occasionally go above 0 when new units are received out of order).
 
+## checkAddress
+The command returns information about the current address validity.
+```
+$ curl --data '{"jsonrpc":"2.0", "id":1, "method":"checkAddress", "params":["QZEM3UWTG5MPKYZYRMUZLNLX5AL437O3"] }' http://127.0.0.1:6332
+{"jsonrpc":"2.0","result":{"ok"},"id":1}
+```
+
 ## getnewaddress
 
 This command generates a new TrustNote address in your wallet.  You will likely want to use it to create a new deposit address and bind it to a user account.
