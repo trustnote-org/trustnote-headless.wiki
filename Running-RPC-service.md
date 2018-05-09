@@ -24,6 +24,13 @@ $ curl --data '{"jsonrpc":"2.0", "id":1, "method":"checkAddress", "params":["QZE
 {"jsonrpc":"2.0","result":{"ok"},"id":1}
 ```
 
+## getalladdress
+The command returns information about the addresses of wallet.
+```
+$ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getalladdress", "params":{} }' http://127.0.0.1:6332
+{"jsonrpc":"2.0","result":["0-0-QZEM3UWTG5MPKYZYRMUZLNLX5AL437O3"],"id":1}
+```
+
 ## getnewaddress
 
 This command generates a new TrustNote address in your wallet.  You will likely want to use it to create a new deposit address and bind it to a user account.
